@@ -1,0 +1,24 @@
+.animate-spin {
+  animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-145%);
+  }
+}
+
+.animate-slides {
+  animation: slide 15s linear infinite;
+}
